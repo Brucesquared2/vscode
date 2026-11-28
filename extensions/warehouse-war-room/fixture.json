@@ -1,0 +1,15 @@
+{
+  "schema": "warehouse-observation/v1",
+  "observedAt": "2026-01-01T12:00:00Z",
+  "source": "Synthetic fixture — not connected to any services",
+  "nodes": [
+    {"id": "demo-store", "label": "Demo archive node", "health": "healthy", "services": [{"id": "demo-index", "label": "Artifact index", "health": "healthy"}]},
+    {"id": "demo-worker", "label": "Demo worker node", "health": "degraded", "services": [{"id": "demo-runtime", "label": "Worker runtime", "health": "unknown"}]}
+  ],
+  "queue": [
+    {"id": "demo-1", "title": "Inspect a candidate component", "state": "waiting-approval", "evidence": "Synthetic request; this view cannot approve it"}
+  ],
+  "events": [
+    {"id": "demo-event-1", "time": "2026-01-01T11:59:00Z", "kind": "Observation", "text": "Demo worker last reported degraded health.", "evidence": "Synthetic snapshot; no live signal"}
+  ]
+}

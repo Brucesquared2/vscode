@@ -1,0 +1,22 @@
+{
+  "name": "warehouse-war-room",
+  "displayName": "Warehouse War Room",
+  "description": "Read-only operations cockpit for Code-OSS: observations, queues and native terminal.",
+  "version": "0.1.0",
+  "publisher": "warehouse-dev",
+  "engines": {"vscode": "^1.95.0"},
+  "main": "./extension.js",
+  "scripts": {"test": "node --test"},
+  "activationEvents": ["onView:warehouseWarRoom.assets"],
+  "capabilities": {"untrustedWorkspaces": {"supported": true}},
+  "contributes": {
+    "commands": [
+      {"command": "warehouseWarRoom.open", "title": "Warehouse: Open War Room"},
+      {"command": "warehouseWarRoom.load", "title": "Warehouse: Load Local Observation Snapshot"},
+      {"command": "warehouseWarRoom.fixture", "title": "Warehouse: Reset to Demo Fixture"},
+      {"command": "warehouseWarRoom.terminal", "title": "Warehouse: Open Native Terminal"}
+    ],
+    "viewsContainers": {"activitybar": [{"id": "warehouseWarRoom", "title": "Warehouse", "icon": "warehouse.svg"}]},
+    "views": {"warehouseWarRoom": [{"id": "warehouseWarRoom.assets", "name": "Fleet and queues"}]}
+  }
+}
